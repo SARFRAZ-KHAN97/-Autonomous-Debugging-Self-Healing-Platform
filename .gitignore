@@ -1,0 +1,13 @@
+node_modules
+.turbo
+.runlogs
+.next
+dist
+coverage
+.env
+.env.local
+.venv
+__pycache__
+*.pyc
+.DS_Store
+Thumbs.db

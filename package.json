@@ -1,0 +1,22 @@
+{
+  "name": "autonomous-debugging-platform",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.19.0",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:web": "pnpm --filter @selfheal/web dev",
+    "dev:api": "pnpm --filter @selfheal/api dev",
+    "dev:ai": "pnpm --filter @selfheal/ai-service dev",
+    "demo:node": "pnpm --filter @selfheal/sdk-node build && node ./examples/node-demo-app.mjs",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "setup:ai": "python -m pip install -r ./apps/ai-service/requirements.txt"
+  },
+  "devDependencies": {
+    "turbo": "^2.5.3",
+    "typescript": "^5.8.3"
+  }
+}
